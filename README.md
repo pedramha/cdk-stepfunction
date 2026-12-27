@@ -1,5 +1,7 @@
 # Welcome to your CDK TypeScript project!
 
+This is the sample code for my post [Step Functions with AWS CDK: A Pragmatic Way to Build Workflows](https://pedram.link/a-pragmatic-way-of-developing-workflows-with-step-function-and-aws-cdk/).
+
 This is a blank project for TypeScript development with CDK.
 
 The `cdk.json` file tells the CDK Toolkit how to execute your app.
